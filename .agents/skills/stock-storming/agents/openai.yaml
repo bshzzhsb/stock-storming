@@ -1,0 +1,3 @@
+display_name: Stock Storming
+short_description: 三视角股票与产业链研究
+default_prompt: 用 stock-storming 分析一个产业链或一只股票，分别给出 Serenity、巴菲特和格雷厄姆视角，并形成防御型和进取型投资建议。
